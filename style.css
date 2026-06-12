@@ -1,0 +1,261 @@
+/* ==========================================================================
+   PALETA DE CORES RÚSTICA E ROSA:
+   - Marrom Escuro (#3e2723): Elementos rústicos e texto principal.
+   - Rosa Goiaba (#d81b60): Sua cor favorita com energia.
+   - Rosa Pastel (#f8bbd0): Fundo suave para os cards.
+   - Areia Claro (#efebe9): Fundo geral que lembra a terra limpa.
+   ========================================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Georgia', serif; /* Toque rústico */
+}
+
+body {
+    color: #3e2723;
+    background-color: #efebe9;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* PARTE 1: Menu de Navegação */
+.navbar {
+    background-color: #3e2723;
+    color: #fff;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #f8bbd0;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    font-size: 18px; /* Fontes grandes */
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: all 0.3s;
+}
+
+.nav-links a:hover {
+    color: #3e2723;
+    background-color: #f8bbd0;
+    border-radius: 4px;
+}
+
+/* PARTE 2: Destaque */
+.hero {
+    background: linear-gradient(rgba(62, 39, 35, 0.6), rgba(62, 39, 35, 0.6)), url('https://unsplash.com') no-repeat center center/cover;
+    color: #fff;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px; /* Fonte bem visível */
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero p {
+    font-size: 22px;
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #d81b60;
+    color: #fff;
+    padding: 15px 35px;
+    border-radius: 6px;
+    font-size: 20px;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #ad1457;
+}
+
+/* PARTE 3: Serviços e Planos (4 Cards) */
+.services {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 36px;
+    color: #3e2723;
+    margin-bottom: 50px;
+}
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background-color: #fff;
+    padding: 40px 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(62, 39, 35, 0.1);
+    border: 2px solid #dbd5d0;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #d81b60;
+}
+
+.card-title {
+    font-size: 24px;
+    color: #3e2723;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #f8bbd0;
+    padding-bottom: 10px;
+}
+
+.card-price {
+    font-size: 28px;
+    font-weight: bold;
+    color: #d81b60;
+    margin-bottom: 20px;
+}
+
+.card-desc {
+    font-size: 18px;
+    color: #5d4037;
+    margin-bottom: 30px;
+    min-height: 80px;
+}
+
+.btn-card {
+    display: inline-block;
+    background-color: #3e2723;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+    width: 100%;
+    transition: background 0.3s;
+}
+
+.btn-card:hover {
+    background-color: #d81b60;
+}
+
+/* PARTE 4: Parte Final */
+.footer {
+    background-color: #271410;
+    color: #d7ccc8;
+    padding: 60px 0 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-box {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-box h3 {
+    color: #f8bbd0;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.footer-box p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.footer-box ul {
+    list-style: none;
+}
+
+.footer-box ul li {
+    margin-bottom: 12px;
+}
+
+.social-link {
+    font-size: 18px;
+    font-weight: bold;
+    color: #f8bbd0;
+    transition: color 0.3s;
+}
+
+.social-link:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #4e342e;
+    padding-top: 20px;
+    font-size: 16px;
+}
+
+/* RESPONSIVIDADE (Celular) */
+@media (max-width: 768px) {
+    .navbar .container {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        width: 100%;
+    }
+    .hero h1 {
+        font-size: 36px;
+    }
+    .hero p {
+        font-size: 18px;
+    }
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
